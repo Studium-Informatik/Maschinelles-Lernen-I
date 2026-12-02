@@ -27,6 +27,7 @@
             ps.numpy
             ps.pillow
             ps.scikit-learn
+	          ps.marimo
           ]);
           # Use this environment even if a user-level python3 kernel exists.
           kernel = pkgs.writeTextDir "share/jupyter/kernels/python3/kernel.json"
